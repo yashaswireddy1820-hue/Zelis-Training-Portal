@@ -1,0 +1,33 @@
+﻿@page "{empid:int}"
+@model ZelisTrainingRazorWebApp.Pages.Employees.EditModel
+@{
+    ViewData["Title"] = "Edit Employee";
+}
+
+<h2>Edit Employee Details</h2>
+
+<form method="post">
+    <label asp-for="Employee.EmployeeId">Employee ID:</label>
+    <input asp-for="Employee.EmployeeId" class="form-control" readonly />
+    <hr>
+
+    <label asp-for="Employee.EmployeeName">Name:</label>
+    <input asp-for="Employee.EmployeeName" class="form-control" />
+    <hr>
+
+    <label asp-for="Employee.EmployeeDesignation">Designation:</label>
+    <input asp-for="Employee.EmployeeDesignation" class="form-control" />
+    <hr>
+
+    <label asp-for="Employee.EmployeeEmail">Email:</label>
+    <input asp-for="Employee.EmployeeEmail" class="form-control" />
+    <hr>
+
+    <label asp-for="Employee.EmployeePhone">Phone:</label>
+    <input asp-for="Employee.EmployeePhone" class="form-control" />
+    <hr>
+
+    <input type="submit" value="Save" class="btn btn-primary" />
+</form>
+
+<a asp-page="/Employees/Index">Back to List</a>

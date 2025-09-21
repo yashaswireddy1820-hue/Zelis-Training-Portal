@@ -1,0 +1,22 @@
+﻿@page "{id}"
+@model ZelisTrainingRazorWebApp.Pages.Trainers.EditModel
+@using ZelisTrainingLibrary.Models
+
+<h2>Edit Trainer Details</h2>
+<form method="post">
+    <input type="hidden" asp-for="trainer.TrainerId" />
+    <label asp-for="trainer.TrainerName">Name:</label>
+    <input asp-for="trainer.TrainerName" class="form-control" />
+    <hr>
+    <label asp-for="trainer.Type">Type:</label>
+    <input asp-for="trainer.Type" class="form-control" />
+    <hr>
+    <label asp-for="trainer.TrainerEmail">Email:</label>
+    <input asp-for="trainer.TrainerEmail" class="form-control" />
+    <hr>
+    <label asp-for="trainer.Phone">Phone:</label>
+    <input asp-for="trainer.Phone" class="form-control" />
+    <hr />
+    <input type="submit" value="Save" class="btn btn-success" />
+</form>
+<a href="/Trainers/Index">Back to List</a>

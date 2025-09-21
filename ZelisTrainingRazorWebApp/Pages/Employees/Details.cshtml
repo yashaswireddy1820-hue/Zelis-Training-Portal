@@ -1,0 +1,16 @@
+﻿@page "{empid}"
+@model ZelisTrainingRazorWebApp.Pages.Employees.DetailsModel
+@{
+    ViewData["Title"] = "Employee Details";
+}
+
+<h2>Employee Details</h2>
+
+<div>
+    <p><strong>Employee ID:</strong> @Model.Employee.EmployeeId</p>
+    <p><strong>Name:</strong> @Model.Employee.EmployeeName</p>
+    <p><strong>Designation:</strong> @Model.Employee.EmployeeDesignation</p>
+    <p><strong>Email:</strong> @Model.Employee.EmployeeEmail</p>
+    <p><strong>Phone:</strong> @Model.Employee.EmployeePhone</p>
+</div>
+<a asp-page="/Employees/Index">Back to List</a>
